@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>HumanWrite ✨</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="parchment">
+  <h1>Talk-e-Tool </h1>
+  <p class="subtitle">Words, but alive.</p>
+
+  <textarea id="prompt" placeholder="Write your thoughts here..."></textarea>
+
+  <select id="style">
+    <option value="professional">Professional</option>
+    <option value="college">College</option>
+    <option value="friendly">Friendly</option>
+    <option value="magical">Magical</option>
+    <option value="poetic">Poetic</option>
+  </select>
+
+  <select id="type">
+    <option value="email">Email</option>
+    <option value="essay">Essay</option>
+    <option value="story">Story</option>
+    <option value="poem">Poem</option>
+    <option value="code">Code</option>
+    <option value="blog">Blog</option>
+    <option value="social">Caption</option>
+    <option value="feedback">Feedback</option>
+    <option value="other">Other</option>
+  </select>
+
+
+
+  <div class="toggles">
+    <label><input type="checkbox" id="humanize" checked> Humanize</label>
+    <label><input type="checkbox" id="grammar" checked> Grammar & Clarity</label>
+    <label><input type="checkbox" id="ai_soften" checked> Reduce AI Patterns</label>
+    <label><input type="checkbox" id="plagiarism" checked> Check for Plagiarism</label>
+    <label><input type="checkbox" id="creativity" checked> Boost Creativity</label>
+    <label><input type="checkbox" id="lengthen"> Lengthen</label>
+  </div>
+
+  <button onclick="send()">Cast Spell</button>
+
+  <div id="output"></div>
+  
+</div>
+<div class="sparkles"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
